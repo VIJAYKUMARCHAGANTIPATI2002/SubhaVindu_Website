@@ -1,6 +1,7 @@
 import React from 'react';
 import { MessageCircle, ShieldCheck, Award, Sparkles, Clock } from 'lucide-react';
 import { BRAND, VIDEOS, getWhatsAppUrl } from '../data/cateringData';
+import { assetUrl } from '../utils/assetUrl';
 import { SubpageHero } from '../components/SubpageHero';
 import { BrassSectionRule } from '../components/Decorations';
 import { NeedCustomPackageBanner, PlanFeastBanner } from '../components/MenuExtras';
@@ -60,7 +61,7 @@ export const AboutPage: React.FC = () => {
               <div className="absolute -inset-3 rounded-3xl border border-[#E09F3E]/55 translate-x-2 translate-y-2 pointer-events-none" />
               <div className="relative rounded-3xl overflow-hidden border border-[#E09F3E]/40 shadow-editorial bg-white">
                 <img
-                  src="/images/about-chef.jpg"
+                  src={assetUrl('/images/about-chef.jpg')}
                   alt={`${BRAND.name} Master Chef`}
                   className="w-full h-[420px] object-cover"
                 />

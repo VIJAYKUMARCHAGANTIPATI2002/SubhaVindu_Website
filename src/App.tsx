@@ -44,6 +44,7 @@ const AppShell: React.FC = () => {
           <Route path="/weddings" element={<WeddingsPage />} />
           <Route path="/gallery" element={<GalleryPage />} />
           <Route path="/contact" element={<ContactPage />} />
+          <Route path="*" element={<HomePage />} />
         </Routes>
       </main>
       {!isWeddings && <Footer />}
@@ -53,7 +54,7 @@ const AppShell: React.FC = () => {
 
 export function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <AppShell />
     </BrowserRouter>
   );

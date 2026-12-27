@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Phone, MessageCircle, ChevronRight } from 'lucide-react';
 import { BRAND, getWhatsAppUrl } from '../data/cateringData';
+import { assetUrl } from '../utils/assetUrl';
 
 interface SubpageHeroProps {
   breadcrumb: string;
@@ -94,14 +95,14 @@ export const SubpageHero: React.FC<SubpageHeroProps> = ({
                   muted
                   loop
                   playsInline
-                  poster={circleImage}
+                  poster={assetUrl(circleImage)}
                   className="w-full h-full object-cover"
                 >
-                  <source src={videoBg} type="video/mp4" />
+                  <source src={assetUrl(videoBg)} type="video/mp4" />
                 </video>
               ) : (
                 <img
-                  src={circleImage}
+                  src={assetUrl(circleImage)}
                   alt={breadcrumb}
                   className="w-full h-full object-cover"
                 />

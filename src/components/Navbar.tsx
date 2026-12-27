@@ -13,6 +13,7 @@ import {
   UtensilsCrossed,
 } from 'lucide-react';
 import { BRAND, getWhatsAppUrl } from '../data/cateringData';
+import { assetUrl } from '../utils/assetUrl';
 
 const MENU_PREVIEWS = [
   {
@@ -21,7 +22,7 @@ const MENU_PREVIEWS = [
     price: 'from ₹180 / plate',
     desc: 'Idli, Wada, Pongal, live dosas & authentic chutneys',
     to: '/breakfast',
-    image: '/images/dish-dosa.jpg',
+    image: assetUrl('/images/dish-dosa.jpg'),
     diet: 'veg' as const,
   },
   {
@@ -30,7 +31,7 @@ const MENU_PREVIEWS = [
     price: 'from ₹240 / plate',
     desc: 'Silver to Diamond · 36 to 60 Telugu & North Indian dishes',
     to: '/veg-menu',
-    image: '/images/banana-leaf-feast.jpg',
+    image: assetUrl('/images/banana-leaf-feast.jpg'),
     diet: 'veg' as const,
   },
   {
@@ -39,7 +40,7 @@ const MENU_PREVIEWS = [
     price: 'from ₹320 / plate',
     desc: 'Hyderabadi Dum Biryani, Telangana curries & live starters',
     to: '/non-veg-menu',
-    image: '/images/hero-biryani.jpg',
+    image: assetUrl('/images/hero-biryani.jpg'),
     diet: 'nonveg' as const,
   },
 ];

@@ -17,6 +17,7 @@ import {
   getWhatsAppUrl,
 } from '../data/cateringData';
 import { DiyaRow, WeddingGoldBorder } from '../components/Decorations';
+import { assetUrl } from '../utils/assetUrl';
 
 export const WeddingsPage: React.FC = () => {
   const [foodType, setFoodType] = useState<'Veg' | 'Non-veg'>('Veg');
@@ -122,7 +123,7 @@ Please share wedding packages and tasting details.`;
           muted
           loop
           playsInline
-          poster="/images/wedding-venue.jpg"
+          poster={assetUrl('/images/wedding-venue.jpg')}
           className="absolute inset-0 w-full h-full object-cover opacity-35"
         >
           <source src={VIDEOS.weddingBg} type="video/mp4" />
@@ -138,7 +139,7 @@ Please share wedding packages and tasting details.`;
               </div>
               <div className="w-[270px] sm:w-[330px] h-[360px] sm:h-[430px] rounded-t-[180px] rounded-b-xl overflow-hidden border border-[#E09F3E]/40">
                 <img
-                  src="/images/event-wedding-hall.jpg"
+                  src={assetUrl('/images/event-wedding-hall.jpg')}
                   alt="Royal Hyderabad Wedding Banquet Celebration"
                   className="w-full h-full object-cover"
                 />

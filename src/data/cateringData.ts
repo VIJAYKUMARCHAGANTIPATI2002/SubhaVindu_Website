@@ -1,3 +1,5 @@
+import { assetUrl } from '../utils/assetUrl';
+
 export const BRAND = {
   name: 'SubhaVindu',
   fullName: 'SubhaVindu Caterers',
@@ -12,7 +14,7 @@ export const BRAND = {
   branch2: 'Branch - 2 Kukatpally, Vivekananda Nagar, Hyderabad',
   branch1Short: 'Branch - 1 Uppal Hyderabad, Telangana',
   branch2Short: 'Branch - 2 Kukatpally Hyderabad',
-  logo: '/images/logo.jpeg',
+  logo: assetUrl('/images/logo.jpeg'),
 };
 
 export function getWhatsAppUrl(message: string) {
@@ -25,17 +27,17 @@ export interface HeroSlide {
 }
 
 export const VIDEOS = {
-  heroBg: '/videos/hero-feast-bg.mp4',
-  weddingBg: '/videos/wedding-bg.mp4',
-  culinaryBg: '/videos/culinary-craft-bg.mp4',
+  heroBg: assetUrl('/videos/hero-feast-bg.mp4'),
+  weddingBg: assetUrl('/videos/wedding-bg.mp4'),
+  culinaryBg: assetUrl('/videos/culinary-craft-bg.mp4'),
 };
 
 export const HERO_SLIDES: HeroSlide[] = [
-  { image: '/images/hero-biryani.jpg', caption: 'Hyderabadi dum biryani' },
-  { image: '/images/hero-thali.jpg', caption: 'Pooja & festive feasts' },
-  { image: '/images/banana-leaf-feast.jpg', caption: 'Traditional banana-leaf meal' },
-  { image: '/images/buffet-setup.jpg', caption: 'Royal wedding buffet' },
-  { image: '/images/sweets-platter.jpg', caption: 'Authentic Telugu sweets' },
+  { image: assetUrl('/images/hero-biryani.jpg'), caption: 'Hyderabadi dum biryani' },
+  { image: assetUrl('/images/hero-thali.jpg'), caption: 'Pooja & festive feasts' },
+  { image: assetUrl('/images/banana-leaf-feast.jpg'), caption: 'Traditional banana-leaf meal' },
+  { image: assetUrl('/images/buffet-setup.jpg'), caption: 'Royal wedding buffet' },
+  { image: assetUrl('/images/sweets-platter.jpg'), caption: 'Authentic Telugu sweets' },
 ];
 
 export interface MenuCategory {
@@ -68,7 +70,7 @@ export const VEG_PACKAGES: CateringPackage[] = [
     price: 240,
     priceLabel: '₹240',
     dishesCount: 36,
-    image: '/images/dish-paneer.jpg',
+    image: assetUrl('/images/dish-paneer.jpg'),
     previewCategory: 'SWEET',
     previewItems: ['Bobbatlu', 'Gulab Jamun', 'Kala Jamun', 'Double Ka Meetha'],
     moreCount: 32,
@@ -113,7 +115,7 @@ export const VEG_PACKAGES: CateringPackage[] = [
     price: 270,
     priceLabel: '₹270',
     dishesCount: 42,
-    image: '/images/hero-biryani.jpg',
+    image: assetUrl('/images/hero-biryani.jpg'),
     previewCategory: 'SWEET',
     previewItems: ['Bobbatlu', 'Gulab Jamun', 'Kala Jamun', 'Double Ka Meetha'],
     moreCount: 38,
@@ -168,7 +170,7 @@ export const VEG_PACKAGES: CateringPackage[] = [
     price: 320,
     priceLabel: '₹320',
     dishesCount: 45,
-    image: '/images/dish-paneer.jpg',
+    image: assetUrl('/images/dish-paneer.jpg'),
     previewCategory: 'SWEET',
     previewItems: ['Bobbatlu', 'Gulab Jamun', 'Kala Jamun', 'Double Ka Meetha'],
     moreCount: 41,
@@ -223,7 +225,7 @@ export const VEG_PACKAGES: CateringPackage[] = [
     price: 420,
     priceLabel: '₹420',
     dishesCount: 60,
-    image: '/images/hero-thali.jpg',
+    image: assetUrl('/images/hero-thali.jpg'),
     previewCategory: 'WELCOME DRINK',
     previewItems: ['Hot Badam Milk', 'Cold Badam Milk', 'Watermelon', 'Muskmelon'],
     moreCount: 56,
@@ -291,7 +293,7 @@ export const NONVEG_PACKAGES: CateringPackage[] = [
     price: null,
     priceLabel: 'Price on request',
     dishesCount: 30,
-    image: '/images/dish-mirchi-bajji.jpg',
+    image: assetUrl('/images/dish-mirchi-bajji.jpg'),
     previewCategory: 'SWEET',
     previewItems: ['Gulab Jamun', 'Kala Jamun', 'Double Ka Meetha', 'Jilebi'],
     moreCount: 26,
@@ -346,7 +348,7 @@ export const NONVEG_PACKAGES: CateringPackage[] = [
     price: 320,
     priceLabel: '₹320',
     dishesCount: 24,
-    image: '/images/hero-biryani.jpg',
+    image: assetUrl('/images/hero-biryani.jpg'),
     previewCategory: 'NON-VEG RICE',
     previewItems: ['Chicken Biryani', 'Chicken Pulao', 'Chicken Curry', 'Rumali Roti'],
     moreCount: 20,
@@ -391,7 +393,7 @@ export const NONVEG_PACKAGES: CateringPackage[] = [
     price: 500,
     priceLabel: '₹500',
     dishesCount: 35,
-    image: '/images/sweets-platter.jpg',
+    image: assetUrl('/images/sweets-platter.jpg'),
     previewCategory: 'SWEET',
     previewItems: ['Gulab Jamun', 'Kala Jamun', 'Double Ka Meetha', 'Badusha'],
     moreCount: 31,
@@ -446,7 +448,7 @@ export const NONVEG_PACKAGES: CateringPackage[] = [
     price: 580,
     priceLabel: '₹580',
     dishesCount: 43,
-    image: '/images/dish-starters.jpg',
+    image: assetUrl('/images/dish-starters.jpg'),
     previewCategory: 'WELCOME DRINK',
     previewItems: ['Fruit Punch', 'Seasonal Fruit Juice', 'Rose Milk', 'Chicken 65'],
     moreCount: 39,
@@ -511,7 +513,7 @@ export const NONVEG_PACKAGES: CateringPackage[] = [
     price: 650,
     priceLabel: '₹650',
     dishesCount: 52,
-    image: '/images/hero-thali.jpg',
+    image: assetUrl('/images/hero-thali.jpg'),
     previewCategory: 'WELCOME DRINK',
     previewItems: ['Fruit Punch', 'Badam Milk', 'Seasonal Fruit Juice', 'Mojito'],
     moreCount: 48,
@@ -611,35 +613,35 @@ export const SERVICE_OCCASIONS = [
     occasion: 'Wedding',
     subtitle: 'Wedding Catering',
     description: 'Our Hyderabad wedding caterers deliver grand catering spreads with authentic flavors and warm hospitality.',
-    image: '/images/event-wedding-hall.jpg',
+    image: assetUrl('/images/event-wedding-hall.jpg'),
   },
   {
     title: 'Event',
     occasion: 'Corporate',
     subtitle: 'Corporate Catering',
     description: 'Our Hyderabad corporate caterers provide professional catering with punctual buffet setups and fresh menus.',
-    image: '/images/buffet-setup.jpg',
+    image: assetUrl('/images/buffet-setup.jpg'),
   },
   {
     title: 'Party',
     occasion: 'Birthday',
     subtitle: 'Birthday Catering',
     description: 'Our Hyderabad birthday party caterers craft delicious menus with welcome drinks, live counters and desserts.',
-    image: '/images/event-corporate.jpg',
+    image: assetUrl('/images/event-corporate.jpg'),
   },
   {
     title: 'Event',
     occasion: 'House function',
     subtitle: 'Housewarming & Pooja',
     description: 'Our Hyderabad housewarming caterers serve homely banana-leaf feasts with traditional Satvik purity.',
-    image: '/images/banana-leaf-feast.jpg',
+    image: assetUrl('/images/banana-leaf-feast.jpg'),
   },
   {
     title: 'Event',
     occasion: 'Pooja',
     subtitle: 'Festive & Satvik Feasts',
     description: 'Traditional pure vegetarian pooja spreads cooked fresh on the day with pure ghee and temple-style taste.',
-    image: '/images/hero-thali.jpg',
+    image: assetUrl('/images/hero-thali.jpg'),
   },
 ];
 
@@ -647,56 +649,56 @@ export const SIGNATURE_DISHES = [
   {
     tag: 'NON-VEG',
     title: 'Dum biryani',
-    image: '/images/hero-biryani.jpg',
+    image: assetUrl('/images/hero-biryani.jpg'),
     ctaLabel: 'Non-veg menu',
     ctaTo: '/non-veg-menu',
   },
   {
     tag: 'VEG',
     title: 'Banana-leaf meal',
-    image: '/images/banana-leaf-feast.jpg',
+    image: assetUrl('/images/banana-leaf-feast.jpg'),
     ctaLabel: 'Veg menu',
     ctaTo: '/veg-menu',
   },
   {
     tag: 'SWEETS',
     title: 'Jalebi',
-    image: '/images/dish-jalebi.jpg',
+    image: assetUrl('/images/dish-jalebi.jpg'),
     ctaLabel: 'Veg menu',
     ctaTo: '/veg-menu',
   },
   {
     tag: 'LIVE COUNTER',
     title: 'Starters',
-    image: '/images/dish-starters.jpg',
+    image: assetUrl('/images/dish-starters.jpg'),
     ctaLabel: 'Non-veg menu',
     ctaTo: '/non-veg-menu',
   },
   {
     tag: 'VEG',
     title: 'Andhra meal',
-    image: '/images/hero-thali.jpg',
+    image: assetUrl('/images/hero-thali.jpg'),
     ctaLabel: 'Veg menu',
     ctaTo: '/veg-menu',
   },
   {
     tag: 'SWEETS',
     title: 'Sweets platter',
-    image: '/images/sweets-platter.jpg',
+    image: assetUrl('/images/sweets-platter.jpg'),
     ctaLabel: 'Veg menu',
     ctaTo: '/veg-menu',
   },
   {
     tag: 'BREAKFAST',
     title: 'Dosa',
-    image: '/images/dish-dosa.jpg',
+    image: assetUrl('/images/dish-dosa.jpg'),
     ctaLabel: 'Breakfast menu',
     ctaTo: '/breakfast',
   },
   {
     tag: 'BUFFET',
     title: 'Wedding spread',
-    image: '/images/buffet-setup.jpg',
+    image: assetUrl('/images/buffet-setup.jpg'),
     ctaLabel: 'Weddings',
     ctaTo: '/weddings',
   },
@@ -769,48 +771,48 @@ export const REVIEWS = [
 ];
 
 export const EVENT_MARQUEE_ROW1 = [
-  { image: '/images/buffet-setup.jpg', caption: 'Wedding buffet setup' },
-  { image: '/images/event-wedding-hall.jpg', caption: 'Brass chafing buffet' },
-  { image: '/images/event-corporate.jpg', caption: 'Corporate banana-leaf lunch' },
-  { image: '/images/banana-leaf-feast.jpg', caption: 'Banana-leaf service' },
-  { image: '/images/hero-thali.jpg', caption: 'Festive pooja spread' },
+  { image: assetUrl('/images/buffet-setup.jpg'), caption: 'Wedding buffet setup' },
+  { image: assetUrl('/images/event-wedding-hall.jpg'), caption: 'Brass chafing buffet' },
+  { image: assetUrl('/images/event-corporate.jpg'), caption: 'Corporate banana-leaf lunch' },
+  { image: assetUrl('/images/banana-leaf-feast.jpg'), caption: 'Banana-leaf service' },
+  { image: assetUrl('/images/hero-thali.jpg'), caption: 'Festive pooja spread' },
 ];
 
 export const EVENT_MARQUEE_ROW2 = [
-  { image: '/images/dish-starters.jpg', caption: 'Live serving counter' },
-  { image: '/images/platter-box.jpg', caption: 'Office sadya lunch' },
-  { image: '/images/hero-biryani.jpg', caption: 'House function buffet' },
-  { image: '/images/sweets-platter.jpg', caption: 'Premium sweets counter' },
-  { image: '/images/dish-dosa.jpg', caption: 'Live breakfast counter' },
+  { image: assetUrl('/images/dish-starters.jpg'), caption: 'Live serving counter' },
+  { image: assetUrl('/images/platter-box.jpg'), caption: 'Office sadya lunch' },
+  { image: assetUrl('/images/hero-biryani.jpg'), caption: 'House function buffet' },
+  { image: assetUrl('/images/sweets-platter.jpg'), caption: 'Premium sweets counter' },
+  { image: assetUrl('/images/dish-dosa.jpg'), caption: 'Live breakfast counter' },
 ];
 
 export const REELS_DATA = [
   {
     title: 'Wedding Catering',
     subtitle: 'Grand 700-guest brass buffet & banana leaf spread in Jubilee Hills',
-    image: '/images/event-wedding-hall.jpg',
-    video: '/videos/reel-wedding.mp4',
+    image: assetUrl('/images/event-wedding-hall.jpg'),
+    video: assetUrl('/videos/reel-wedding.mp4'),
     duration: '0:42',
   },
   {
     title: 'Corporate Catering',
     subtitle: 'Seamless executive buffet setup in HITEC City & Madhapur',
-    image: '/images/event-corporate.jpg',
-    video: '/videos/reel-corporate.mp4',
+    image: assetUrl('/images/event-corporate.jpg'),
+    video: assetUrl('/videos/reel-corporate.mp4'),
     duration: '0:35',
   },
   {
     title: 'Birthday Event',
     subtitle: 'Live chaat, starters, biryani & sweet counter for family celebrations',
-    image: '/images/buffet-setup.jpg',
-    video: '/videos/reel-birthday.mp4',
+    image: assetUrl('/images/buffet-setup.jpg'),
+    video: assetUrl('/videos/reel-birthday.mp4'),
     duration: '0:28',
   },
   {
     title: "Home Party's",
     subtitle: 'Freshly cooked Telugu delicacies served hot for housewarmings',
-    image: '/images/banana-leaf-feast.jpg',
-    video: '/videos/reel-homeparty.mp4',
+    image: assetUrl('/images/banana-leaf-feast.jpg'),
+    video: assetUrl('/videos/reel-homeparty.mp4'),
     duration: '0:38',
   },
 ];
@@ -823,7 +825,7 @@ export const BLOG_POSTS = [
     title: 'Reception Catering in Nizampet: Menu & Planning Guide',
     excerpt:
       'Planning the perfect wedding reception in Nizampet requires delicious food and seamless service. Discover traditional...',
-    image: '/images/event-wedding-hall.jpg',
+    image: assetUrl('/images/event-wedding-hall.jpg'),
     content: [
       'Hosting a grand wedding reception in Nizampet means delighting 300 to 1,000+ guests with piping hot starters, authentic Hyderabadi Dum Biryani, rich paneer gravies, and freshly prepared sweets like Double Ka Meetha and Bobbatlu.',
       'We recommend balancing 2 welcome drinks, 2–3 live starters, a dedicated South & North Indian main course line, and a traditional dessert bar. Always plan plate counts at 85% of your invite list with a 10% fresh buffer.',
@@ -837,7 +839,7 @@ export const BLOG_POSTS = [
     title: 'Small Party Catering in Dilsukhnagar | Menus & Planning Guide',
     excerpt:
       'Planning a family gathering or intimate celebration in Dilsukhnagar? Discover how to choose the perfect menu and manage...',
-    image: '/images/platter-box.jpg',
+    image: assetUrl('/images/platter-box.jpg'),
     content: [
       'For birthdays, Satyanarayana Vratham poojas, cradle ceremonies, and housewarmings of 20 to 60 guests in Dilsukhnagar and LB Nagar, simplicity and authentic home-style taste matter most.',
       'Our Veg Silver (₹240/plate) and Gold (₹270/plate) packages deliver 36 to 42 thoughtfully balanced Telugu dishes—including Pulihora, Gutti Vankaya, Bobbatlu, Mirchi Bajji, and hot Sambar—without stretching your budget.',
@@ -851,7 +853,7 @@ export const BLOG_POSTS = [
     title: 'Biryani Catering in Kukatpally: Menu & Planning Guide',
     excerpt:
       'Hosting an event in Kukatpally and want to treat your guests to authentic Hyderabadi biryani? Here is your complete planning...',
-    image: '/images/hero-biryani.jpg',
+    image: assetUrl('/images/hero-biryani.jpg'),
     content: [
       'Authentic Hyderabadi Kachchi Dum Biryani cooked slowly over charcoal with aged basmati rice, saffron milk, fried onions, and hand-ground garam masala is the showstopper of any Kukatpally celebration.',
       'Pair Chicken or Mutton Dum Biryani with tangy Mirchi Ka Salan, cooling Burani Raita, crispy Chicken 65 starters, and warm Double Ka Meetha topped with roasted cashews.',
@@ -948,22 +950,22 @@ export const TERMS_AND_CONDITIONS = [
 ];
 
 export const GALLERY_ITEMS = [
-  { image: '/images/event-wedding-hall.jpg', title: 'Grand Wedding Reception Hall', category: 'Weddings' },
-  { image: '/images/buffet-setup.jpg', title: 'Brass Chafing Buffet Counter', category: 'Buffets' },
-  { image: '/images/banana-leaf-feast.jpg', title: 'Authentic Aritaku Bhojanam', category: 'Banana Leaf' },
-  { image: '/images/hero-biryani.jpg', title: 'Hyderabadi Dum Biryani Handi', category: 'Biryani & Curries' },
-  { image: '/images/sweets-platter.jpg', title: 'Royal Telugu Sweets Platter', category: 'Sweets' },
-  { image: '/images/event-corporate.jpg', title: 'Corporate Office Executive Buffet', category: 'Buffets' },
-  { image: '/images/platter-box.jpg', title: 'Premium Meal Platter Boxes', category: 'Banana Leaf' },
-  { image: '/images/dish-starters.jpg', title: 'Live Kebab & Starters Counter', category: 'Live Counters' },
-  { image: '/images/hero-thali.jpg', title: 'Brass Thali Pooja & Festive Feast', category: 'Banana Leaf' },
-  { image: '/images/dish-jalebi.jpg', title: 'Live Saffron Jalebi Station', category: 'Sweets' },
-  { image: '/images/dish-dosa.jpg', title: 'Crispy Live Dosa & Tiffins', category: 'Live Counters' },
-  { image: '/images/dish-paneer.jpg', title: 'Paneer Butter Masala & Rumali Roti', category: 'Biryani & Curries' },
-  { image: '/images/dish-mirchi-bajji.jpg', title: 'Andhra Stuffed Mirchi Bajji', category: 'Live Counters' },
-  { image: '/images/dish-double-ka-meetha.jpg', title: 'Hyderabadi Double Ka Meetha', category: 'Sweets' },
-  { image: '/images/wedding-venue.jpg', title: 'Royal Heritage Palace Banquet', category: 'Weddings' },
-  { image: '/images/about-chef.jpg', title: 'Our Master Chefs & Kitchen Craft', category: 'Weddings' },
+  { image: assetUrl('/images/event-wedding-hall.jpg'), title: 'Grand Wedding Reception Hall', category: 'Weddings' },
+  { image: assetUrl('/images/buffet-setup.jpg'), title: 'Brass Chafing Buffet Counter', category: 'Buffets' },
+  { image: assetUrl('/images/banana-leaf-feast.jpg'), title: 'Authentic Aritaku Bhojanam', category: 'Banana Leaf' },
+  { image: assetUrl('/images/hero-biryani.jpg'), title: 'Hyderabadi Dum Biryani Handi', category: 'Biryani & Curries' },
+  { image: assetUrl('/images/sweets-platter.jpg'), title: 'Royal Telugu Sweets Platter', category: 'Sweets' },
+  { image: assetUrl('/images/event-corporate.jpg'), title: 'Corporate Office Executive Buffet', category: 'Buffets' },
+  { image: assetUrl('/images/platter-box.jpg'), title: 'Premium Meal Platter Boxes', category: 'Banana Leaf' },
+  { image: assetUrl('/images/dish-starters.jpg'), title: 'Live Kebab & Starters Counter', category: 'Live Counters' },
+  { image: assetUrl('/images/hero-thali.jpg'), title: 'Brass Thali Pooja & Festive Feast', category: 'Banana Leaf' },
+  { image: assetUrl('/images/dish-jalebi.jpg'), title: 'Live Saffron Jalebi Station', category: 'Sweets' },
+  { image: assetUrl('/images/dish-dosa.jpg'), title: 'Crispy Live Dosa & Tiffins', category: 'Live Counters' },
+  { image: assetUrl('/images/dish-paneer.jpg'), title: 'Paneer Butter Masala & Rumali Roti', category: 'Biryani & Curries' },
+  { image: assetUrl('/images/dish-mirchi-bajji.jpg'), title: 'Andhra Stuffed Mirchi Bajji', category: 'Live Counters' },
+  { image: assetUrl('/images/dish-double-ka-meetha.jpg'), title: 'Hyderabadi Double Ka Meetha', category: 'Sweets' },
+  { image: assetUrl('/images/wedding-venue.jpg'), title: 'Royal Heritage Palace Banquet', category: 'Weddings' },
+  { image: assetUrl('/images/about-chef.jpg'), title: 'Our Master Chefs & Kitchen Craft', category: 'Weddings' },
 ];
 
 export const WEDDING_FUNCTIONS_CATALOG = [

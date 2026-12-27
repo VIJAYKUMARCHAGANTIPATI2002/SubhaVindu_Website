@@ -1,5 +1,6 @@
 import React, { useState, useRef } from 'react';
 import { Link } from 'react-router-dom';
+import { assetUrl } from '../utils/assetUrl';
 import {
   ArrowRight,
   ArrowUpRight,
@@ -100,7 +101,7 @@ export const HomePage: React.FC = () => {
           muted
           loop
           playsInline
-          poster="/images/hero-biryani.jpg"
+          poster={assetUrl('/images/hero-biryani.jpg')}
           className="absolute inset-0 w-full h-full object-cover scale-[1.03]"
         >
           <source src={VIDEOS.heroBg} type="video/mp4" />
@@ -563,7 +564,7 @@ export const HomePage: React.FC = () => {
 
             <div className="lg:col-span-6 relative min-h-[340px]">
               <img
-                src="/images/platter-box.jpg"
+                src={assetUrl('/images/platter-box.jpg')}
                 alt="Ready-to-serve Indian Meal Platter Box"
                 className="w-full h-full object-cover"
               />
@@ -835,14 +836,14 @@ export const HomePage: React.FC = () => {
           <div className="lg:col-span-5 relative">
             <div className="rounded-3xl overflow-hidden border-2 border-[#E09F3E]/45 shadow-editorial">
               <img
-                src="/images/banana-leaf-feast.jpg"
+                src={assetUrl('/images/banana-leaf-feast.jpg')}
                 alt="Traditional Banana Leaf Feast"
                 className="w-full h-[400px] object-cover"
               />
             </div>
             <div className="hidden sm:block absolute -bottom-6 -right-6 w-44 h-44 rounded-2xl overflow-hidden border-4 border-[#FFF3B0] shadow-editorialDark">
               <img
-                src="/images/about-chef.jpg"
+                src={assetUrl('/images/about-chef.jpg')}
                 alt="SubhaVindu Master Chef"
                 className="w-full h-full object-cover"
               />

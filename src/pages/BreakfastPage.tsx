@@ -1,6 +1,7 @@
 import React from 'react';
 import { Check, MessageCircle, Sparkles } from 'lucide-react';
 import { BRAND, BREAKFAST_PACKAGES, getWhatsAppUrl } from '../data/cateringData';
+import { assetUrl } from '../utils/assetUrl';
 import { SubpageHero } from '../components/SubpageHero';
 import { BrassSectionRule } from '../components/Decorations';
 import {
@@ -49,7 +50,7 @@ export const BreakfastPage: React.FC = () => {
                 <div>
                   <div className="relative h-48 overflow-hidden">
                     <img
-                      src={pkg.featured ? '/images/dish-dosa.jpg' : '/images/hero-thali.jpg'}
+                      src={assetUrl(pkg.featured ? '/images/dish-dosa.jpg' : '/images/hero-thali.jpg')}
                       alt={pkg.name}
                       className="w-full h-full object-cover"
                     />

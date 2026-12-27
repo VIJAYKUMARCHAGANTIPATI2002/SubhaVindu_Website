@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { MessageCircle, Phone } from 'lucide-react';
 import { BRAND, TERMS_AND_CONDITIONS, getWhatsAppUrl } from '../data/cateringData';
+import { assetUrl } from '../utils/assetUrl';
 import { BrassSectionRule } from './Decorations';
 
 export const MenuSwitcher: React.FC<{ active: 'breakfast' | 'veg' | 'nonveg' }> = ({ active }) => {
@@ -145,7 +146,7 @@ export const PlanFeastBanner: React.FC = () => (
 
         <div className="lg:col-span-5 relative min-h-[260px]">
           <img
-            src="/images/hero-thali.jpg"
+            src={assetUrl('/images/hero-thali.jpg')}
             alt="Traditional Indian Festive Feast"
             className="w-full h-full object-cover"
           />
