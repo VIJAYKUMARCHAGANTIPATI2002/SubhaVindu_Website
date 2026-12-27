@@ -1,0 +1,170 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    background-color: #fffdf2;
+    color: #540b0e;
+    overflow-x: hidden;
+  }
+}
+
+/* Luxury Editorial Typography */
+.font-editorial {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-telugu {
+  font-family: 'Noto Sans Telugu', sans-serif;
+}
+
+/* Architectural Grid Texture on Black Cherry (#540B0E) */
+.bg-cherry-grid {
+  background-color: #540b0e;
+  background-image:
+    linear-gradient(to right, rgba(224, 159, 62, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(224, 159, 62, 0.08) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Architectural Grid Texture on Dark Slate Grey (#335C67) */
+.bg-slate-grid {
+  background-color: #335c67;
+  background-image:
+    linear-gradient(to right, rgba(255, 243, 176, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 243, 176, 0.08) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Warm Vanilla Custard Woven Texture */
+.bg-custard-woven {
+  background-color: #fffdf2;
+  background-image: radial-gradient(rgba(224, 159, 62, 0.16) 0.85px, transparent 0.85px);
+  background-size: 28px 28px;
+}
+
+/* Royal Black Cherry Lattice (Weddings Atelier) */
+.bg-garnet-atelier {
+  background-color: #540b0e;
+  background-image:
+    radial-gradient(rgba(255, 243, 176, 0.13) 1px, transparent 1px),
+    linear-gradient(45deg, transparent 48.5%, rgba(224, 159, 62, 0.08) 49.5%, rgba(224, 159, 62, 0.08) 50.5%, transparent 51.5%),
+    linear-gradient(-45deg, transparent 48.5%, rgba(224, 159, 62, 0.08) 49.5%, rgba(224, 159, 62, 0.08) 50.5%, transparent 51.5%);
+  background-size: 48px 48px;
+}
+
+/* Dual-direction curated event marquees */
+@keyframes marqueeLeft {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes marqueeRight {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+.animate-marquee-left {
+  display: flex;
+  width: max-content;
+  animation: marqueeLeft 46s linear infinite;
+}
+
+.animate-marquee-right {
+  display: flex;
+  width: max-content;
+  animation: marqueeRight 50s linear infinite;
+}
+
+.animate-marquee-ticker {
+  display: flex;
+  width: max-content;
+  animation: marqueeLeft 32s linear infinite;
+}
+
+.marquee-wrapper:hover .animate-marquee-left,
+.marquee-wrapper:hover .animate-marquee-right,
+.marquee-wrapper:hover .animate-marquee-ticker {
+  animation-play-state: paused;
+}
+
+/* Indian FSSAI Veg / Non-Veg Food Indicators */
+.veg-indicator {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  height: 14px;
+  border: 1.5px solid #15803d;
+  border-radius: 3px;
+  background: #ffffff;
+  flex-shrink: 0;
+}
+.veg-indicator::after {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 9999px;
+  background: #15803d;
+}
+
+.nonveg-indicator {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  height: 14px;
+  border: 1.5px solid #9e2a2b;
+  border-radius: 3px;
+  background: #ffffff;
+  flex-shrink: 0;
+}
+.nonveg-indicator::after {
+  content: '';
+  width: 0;
+  height: 0;
+  border-left: 3.5px solid transparent;
+  border-right: 3.5px solid transparent;
+  border-bottom: 6px solid #9e2a2b;
+}
+
+/* Editorial Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #fff8d6;
+}
+::-webkit-scrollbar-thumb {
+  background: #e09f3e;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9e2a2b;
+}
+
+/* Print styling for Wedding Menu PDF */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #fffdf2 !important;
+    color: #540b0e !important;
+  }
+}
